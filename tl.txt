@@ -1,0 +1,2 @@
+tl - Team lead will lead the group of developers and giving task to the individuals
+.
